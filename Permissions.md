@@ -1,6 +1,3 @@
-Permissions
--
-
  - `crewchat.use` - Allows player to use `/crewchat`
  - `crewchat.chat` - Allows player to use `/chat`
  - `crewchat.me` - Allows player to use `/me`
