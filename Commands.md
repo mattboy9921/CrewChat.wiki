@@ -1,6 +1,3 @@
-Commands
--
-
 CrewChat:
  - `/crewchat` - Shows version
  - `/crewchat reload` - Reloads plugin
