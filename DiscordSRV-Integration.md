@@ -31,3 +31,12 @@ Channels: {"global": "000000000000000000"}
 ...
 ```
 Here, you can link your in game channels, as you specified in CrewChat's `config.conf` file to your Discord server's channels. Assuming you don't define any extra channels and just link the `global` one like the example above, all in game messages from all channels will go to that one linked channel.
+
+## Additional Configuration
+There are two Discord related settings available through CrewChat:
+
+In each channel config within `config.conf`, you can set `show-channel-name-discord` to `true` to show the **in game** channel name on Discord.
+
+Globally, you can also set the option `show-discord-channel-name-in-game` to `true` to show the **Discord** channel name on in game messages.
+
+Also note that CrewChat supports both traditional and the `Experiment_WebhookChatMessageDelivery` options for DiscordSRV.
