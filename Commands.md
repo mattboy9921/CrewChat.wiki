@@ -2,6 +2,8 @@ CrewChat:
  - `/crewchat` - Shows version
  - `/crewchat reload` - Reloads plugin
  - `/crewchat help` - Shows CrewChat command help
+ - `/crewchat info` - Shows CrewChat general info
+ - `/crewchat info channel <channel>` - Shows all information about specified channel
  - Alias: `/cc`
  
  Chat:
@@ -11,6 +13,10 @@ CrewChat:
  - `/chat subscribe <channel>` - Subscribes player to `<channel>`
  - `/chat unsubscribe <channel>` - Unsubscribes player from `<channel>`
  - `/chat switch <channel>` - Switches player's active channel
+ - `/chat mute <player>` - Mutes `<player>` for 24 hours
+ - `/chat deafen` - Deafens player from all chat messages
+ - `/chat send <channel> [message]` - Sends a message to a specified channel without switching to it
+ - `/chat mention <player>` - Mention a player in game or user on Discord
  - Alias: `/c`
  
  Me:
