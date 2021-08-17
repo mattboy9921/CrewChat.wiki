@@ -2,9 +2,15 @@
  - `crewchat.chat` - Allows player to use `/chat`
  - `crewchat.me` - Allows player to use `/me`
  - `crewchat.pm` - Allows player to use `/msg` and `/reply`
- - `crewchat.subscribe.<channel>` - Allows player to subscribe to `<channel>`
- - `crewchat.unsubscribe.<channel>` - Allows player to unsubscribe from `<channel>`
- - `crewchat.active.<channel>` - Allows player to set `<channel>` as active channel
+ - `crewchat.chat.subscribe.<channel>` - Allows player to subscribe to `<channel>`
+ - `crewchat.chat.unsubscribe.<channel>` - Allows player to unsubscribe from `<channel>`
+ - `crewchat.chat.switch.<channel>` - Allows player to switch `<channel>` as active channel
+ - `crewchat.chat.mute` - Allows player to mute/unmute players
+ - `crewchat.chat.deafen` - Allows player to deafen/undeafen themself
+ - `crewchat.chat.send` - Allows player to use `/chat send`
+ - `crewchat.chat.mention` - Allows player to use `/chata mention`
+ - `crewchat.chat.info` -  Allows player to run `/chat info`
  - `crewchat.speak.<channel>` - Allows player to speak in `<channel>`
  - `crewchat.reload` - Allows player to use `/crewchat reload`
- - `crewchat.chat.info` -  Allows player to run `/chat info`
+ - `crewchat.info` - Allows player to use `/crewchat info`
+ - `crewchat.info.channel` - Allows player to use `/crewchat info channel <channel>`
