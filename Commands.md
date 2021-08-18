@@ -21,6 +21,10 @@ CrewChat:
  
  Me:
  - `/me <message>` - Sends third person chat message
+
+ Broadcast:
+ - `/broadcast <message>` - Sends a message to every player online
+ - Alias: `/bc`, `/yell`
  
  Msg:
  - `/msg <player> <message>` - Sends a private message to a player
