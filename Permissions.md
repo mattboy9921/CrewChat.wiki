@@ -17,6 +17,10 @@ Channels:
 - `crewchat.chat.switch.<channel>` - Allows player to switch `<channel>` as active channel
 - `crewchat.speak.<channel>` - Allows player to speak in `<channel>`
 
+Parties:
+- `crewchat.party` - Allows players to join and leave parties
+- `crewchat.party.create` - Allows players to create parties
+
 Administrative:
 - `crewchat.use` - Allows player to use `/crewchat`
 - `crewchat.broadcast` - Allows player to use `/broadcast`
