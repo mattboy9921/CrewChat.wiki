@@ -17,6 +17,7 @@ If you are new, please check out the [Initial Setup](https://github.com/mattboy9
  - Ping players by name
  - Mute/deafen functions
  - DiscordSRV integration
+ - Fully customizable/translatable messages configuration
 
 # About
 
