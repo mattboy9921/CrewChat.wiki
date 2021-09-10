@@ -1,5 +1,21 @@
+# Setup & First Run
+Once you have the CrewChat and Vault (optionally DiscordSRV) jar files in your server's `plugins` directory, there are two permissions that need to be set to ensure proper functionality on the first boot of the server:
+```
+crewchat.default.active.global
+crewchat.speak.global
+```
+The plugin generates a default configuration file (see below section), creating a single "global" channel. These permissions will allow any player that joins to be able to speak in this global channel, essentially just like vanilla chat functions. 
+
+Every permissions group must have a channel set as a "default active" channel. This is what tells the plugin what channel should be the player's active channel the first time they join the server. 
+**Failing to set a default active permission for a group will cause players in that group to be unable to speak in chat.** 
+*Please watch out for group inheritance/parent groups, while this should not cause an issue, it does mean a player could inherit multiple default active permissions. The channel that ends up set as active on first join for these players may be unpredictable.*
+
+The "speak" permission is also required so players can actually send messages in a specified channel (namely global in this case).
+
 # Default Configuration
 By default, CrewChat has a single chat channel called `global`. This name is not special in any way and can be used for anything you like. 
+
+The only permission needed for this default configuration to work is `crewchat.chat.speak.global`. 
 
 The default configuration file looks like this for channels:
 ```yml
