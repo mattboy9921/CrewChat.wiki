@@ -1,4 +1,3 @@
-# Usage
 ## General Chat
 The main usage of CrewChat is chat messages in game. Any message typed is processed through CrewChat to provide the configured formatting and deliver the message to the proper audience. 
 ### Channels
