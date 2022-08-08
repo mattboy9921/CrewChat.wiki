@@ -2,6 +2,8 @@ Welcome to the CrewChat wiki!
 
 If you are new, please check out the [Initial Setup](https://github.com/mattboy9921/CrewChat/wiki/Initial-Setup) guide for info on how to get started with the plugin.
 
+If you want to learn about how to use the features of this plugin, check out [Usage](https://github.com/mattboy9921/CrewChat/wiki/Usage).
+
 If you need help, would like to report a bug or suggest a feature, please don't hesitate to [open an issue](https://github.com/mattboy9921/CrewChat/issues)!
 
 # Plugin Features
